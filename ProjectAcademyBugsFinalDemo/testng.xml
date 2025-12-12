@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+     <class name="testModules.HeaderTest"/>
+      <class name="testModules.FooterTest"></class>
+      <class name="testModules.HomepageElementsTest"></class>
+      <class name="testModules.TypesofBugsElementsTest"></class>
+      <class name="testModules.FindBugsElementsTest"></class>
+      <class name="testModules.ReportBugsPageElementsTest"></class>
+      <class name="testModules.TourtipExplorerTest"></class>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

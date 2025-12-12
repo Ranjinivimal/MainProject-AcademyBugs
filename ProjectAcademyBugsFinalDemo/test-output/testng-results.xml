@@ -1,0 +1,634 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="38" passed="37" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-12T17:45:55 GMT+04:00" name="Suite" finished-at="2025-12-12T18:08:30 GMT+04:00" duration-ms="1354954">
+    <groups>
+    </groups>
+    <test started-at="2025-12-12T17:45:55 GMT+04:00" name="Test" finished-at="2025-12-12T18:08:30 GMT+04:00" duration-ms="1354954">
+      <class name="testModules.HomepageElementsTest">
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.HomepageElementsTest@7d8995e]" started-at="2025-12-12T17:46:31 GMT+04:00" name="openpage" finished-at="2025-12-12T17:46:37 GMT+04:00" duration-ms="5809" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="mainTest()[pri:0, instance:testModules.HomepageElementsTest@7d8995e]" started-at="2025-12-12T17:46:37 GMT+04:00" name="mainTest" finished-at="2025-12-12T17:47:51 GMT+04:00" duration-ms="74281" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mainTest -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.HomepageElementsTest@7d8995e]" started-at="2025-12-12T17:47:51 GMT+04:00" name="closepage" finished-at="2025-12-12T17:47:52 GMT+04:00" duration-ms="242" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+      </class> <!-- testModules.HomepageElementsTest -->
+      <class name="testModules.HeaderTest">
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.HeaderTest@222545dc]" started-at="2025-12-12T17:45:56 GMT+04:00" name="openpage" finished-at="2025-12-12T17:46:02 GMT+04:00" duration-ms="6428" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="headerTestcall()[pri:0, instance:testModules.HeaderTest@222545dc]" started-at="2025-12-12T17:46:02 GMT+04:00" name="headerTestcall" finished-at="2025-12-12T17:46:16 GMT+04:00" duration-ms="14468" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- headerTestcall -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.HeaderTest@222545dc]" started-at="2025-12-12T17:46:16 GMT+04:00" name="closepage" finished-at="2025-12-12T17:46:17 GMT+04:00" duration-ms="189" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+      </class> <!-- testModules.HeaderTest -->
+      <class name="testModules.TourtipExplorerTest">
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.TourtipExplorerTest@6aeb35e6]" started-at="2025-12-12T18:07:43 GMT+04:00" name="openpage" finished-at="2025-12-12T18:07:49 GMT+04:00" duration-ms="5937" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="Tourtiptest()[pri:0, instance:testModules.TourtipExplorerTest@6aeb35e6]" started-at="2025-12-12T18:07:49 GMT+04:00" name="Tourtiptest" finished-at="2025-12-12T18:08:30 GMT+04:00" duration-ms="41658" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Tourtiptest -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.TourtipExplorerTest@6aeb35e6]" started-at="2025-12-12T18:08:30 GMT+04:00" name="closepage" finished-at="2025-12-12T18:08:30 GMT+04:00" duration-ms="204" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+      </class> <!-- testModules.TourtipExplorerTest -->
+      <class name="testModules.FindBugsElementsTest">
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:48:37 GMT+04:00" name="openpage" finished-at="2025-12-12T17:48:45 GMT+04:00" duration-ms="8254" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="BugDemo1()[pri:1, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:48:45 GMT+04:00" name="BugDemo1" finished-at="2025-12-12T17:48:51 GMT+04:00" duration-ms="5969" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BugDemo1 -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:48:51 GMT+04:00" name="closepage" finished-at="2025-12-12T17:48:51 GMT+04:00" duration-ms="186" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:48:51 GMT+04:00" name="openpage" finished-at="2025-12-12T17:49:06 GMT+04:00" duration-ms="14994" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="BugDemo2()[pri:2, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:49:06 GMT+04:00" name="BugDemo2" finished-at="2025-12-12T17:49:32 GMT+04:00" duration-ms="26425" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BugDemo2 -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:49:32 GMT+04:00" name="closepage" finished-at="2025-12-12T17:49:33 GMT+04:00" duration-ms="338" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:49:33 GMT+04:00" name="openpage" finished-at="2025-12-12T17:49:39 GMT+04:00" duration-ms="6384" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="BugDemo2b()[pri:3, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:49:39 GMT+04:00" name="BugDemo2b" finished-at="2025-12-12T17:49:58 GMT+04:00" duration-ms="18287" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BugDemo2b -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:49:58 GMT+04:00" name="closepage" finished-at="2025-12-12T17:49:58 GMT+04:00" duration-ms="204" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:49:58 GMT+04:00" name="openpage" finished-at="2025-12-12T17:50:03 GMT+04:00" duration-ms="5497" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="BugDemo3()[pri:4, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:50:03 GMT+04:00" name="BugDemo3" finished-at="2025-12-12T17:50:25 GMT+04:00" duration-ms="21417" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BugDemo3 -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:50:25 GMT+04:00" name="closepage" finished-at="2025-12-12T17:50:25 GMT+04:00" duration-ms="362" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:50:25 GMT+04:00" name="openpage" finished-at="2025-12-12T17:50:31 GMT+04:00" duration-ms="5801" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="BugDemo4()[pri:5, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:50:31 GMT+04:00" name="BugDemo4" finished-at="2025-12-12T17:50:51 GMT+04:00" duration-ms="20200" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BugDemo4 -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:50:51 GMT+04:00" name="closepage" finished-at="2025-12-12T17:50:52 GMT+04:00" duration-ms="530" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:50:52 GMT+04:00" name="openpage" finished-at="2025-12-12T17:51:01 GMT+04:00" duration-ms="9438" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="BugDemo4b()[pri:6, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:51:01 GMT+04:00" name="BugDemo4b" finished-at="2025-12-12T17:51:30 GMT+04:00" duration-ms="28786" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BugDemo4b -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:51:30 GMT+04:00" name="closepage" finished-at="2025-12-12T17:51:30 GMT+04:00" duration-ms="262" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:51:30 GMT+04:00" name="openpage" finished-at="2025-12-12T17:51:38 GMT+04:00" duration-ms="7499" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="BugDemo5()[pri:7, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:51:38 GMT+04:00" name="BugDemo5" finished-at="2025-12-12T17:52:42 GMT+04:00" duration-ms="64592" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BugDemo5 -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:52:42 GMT+04:00" name="closepage" finished-at="2025-12-12T17:52:42 GMT+04:00" duration-ms="278" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:52:42 GMT+04:00" name="openpage" finished-at="2025-12-12T17:52:49 GMT+04:00" duration-ms="6271" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="BugDemo6()[pri:8, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:52:49 GMT+04:00" name="BugDemo6" finished-at="2025-12-12T17:53:21 GMT+04:00" duration-ms="32427" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BugDemo6 -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:53:21 GMT+04:00" name="closepage" finished-at="2025-12-12T17:53:22 GMT+04:00" duration-ms="423" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:53:22 GMT+04:00" name="openpage" finished-at="2025-12-12T17:53:28 GMT+04:00" duration-ms="6477" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="BugDemo7()[pri:9, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:53:28 GMT+04:00" name="BugDemo7" finished-at="2025-12-12T17:53:55 GMT+04:00" duration-ms="27109" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BugDemo7 -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:53:55 GMT+04:00" name="closepage" finished-at="2025-12-12T17:53:56 GMT+04:00" duration-ms="541" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:53:56 GMT+04:00" name="openpage" finished-at="2025-12-12T17:54:02 GMT+04:00" duration-ms="6157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="BugDemo8()[pri:10, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:54:02 GMT+04:00" name="BugDemo8" finished-at="2025-12-12T17:54:25 GMT+04:00" duration-ms="22823" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BugDemo8 -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:54:25 GMT+04:00" name="closepage" finished-at="2025-12-12T17:54:25 GMT+04:00" duration-ms="873" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:54:25 GMT+04:00" name="openpage" finished-at="2025-12-12T17:54:32 GMT+04:00" duration-ms="6598" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="BugDemo9()[pri:11, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:54:32 GMT+04:00" name="BugDemo9" finished-at="2025-12-12T17:55:03 GMT+04:00" duration-ms="30660" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BugDemo9 -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:55:03 GMT+04:00" name="closepage" finished-at="2025-12-12T17:55:03 GMT+04:00" duration-ms="236" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:55:03 GMT+04:00" name="openpage" finished-at="2025-12-12T17:55:09 GMT+04:00" duration-ms="5735" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="BugDemo10()[pri:12, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:55:09 GMT+04:00" name="BugDemo10" finished-at="2025-12-12T17:55:30 GMT+04:00" duration-ms="21477" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BugDemo10 -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:55:30 GMT+04:00" name="closepage" finished-at="2025-12-12T17:55:31 GMT+04:00" duration-ms="421" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:55:31 GMT+04:00" name="openpage" finished-at="2025-12-12T17:55:36 GMT+04:00" duration-ms="5601" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="BugDemo11()[pri:13, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:55:36 GMT+04:00" name="BugDemo11" finished-at="2025-12-12T17:55:59 GMT+04:00" duration-ms="23074" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BugDemo11 -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:55:59 GMT+04:00" name="closepage" finished-at="2025-12-12T17:56:01 GMT+04:00" duration-ms="1917" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:56:01 GMT+04:00" name="openpage" finished-at="2025-12-12T17:56:08 GMT+04:00" duration-ms="6672" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="BugDemo12()[pri:14, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:56:08 GMT+04:00" name="BugDemo12" finished-at="2025-12-12T17:56:35 GMT+04:00" duration-ms="26728" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BugDemo12 -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:56:35 GMT+04:00" name="closepage" finished-at="2025-12-12T17:56:37 GMT+04:00" duration-ms="1892" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:56:37 GMT+04:00" name="openpage" finished-at="2025-12-12T17:56:42 GMT+04:00" duration-ms="5908" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="BugDemo13()[pri:15, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:56:42 GMT+04:00" name="BugDemo13" finished-at="2025-12-12T17:57:22 GMT+04:00" duration-ms="40006" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BugDemo13 -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:57:22 GMT+04:00" name="closepage" finished-at="2025-12-12T17:57:23 GMT+04:00" duration-ms="497" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:57:23 GMT+04:00" name="openpage" finished-at="2025-12-12T17:57:29 GMT+04:00" duration-ms="6128" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="BugDemo14()[pri:16, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:57:29 GMT+04:00" name="BugDemo14" finished-at="2025-12-12T17:57:58 GMT+04:00" duration-ms="28663" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BugDemo14 -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:57:58 GMT+04:00" name="closepage" finished-at="2025-12-12T17:57:58 GMT+04:00" duration-ms="308" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:57:58 GMT+04:00" name="openpage" finished-at="2025-12-12T17:58:05 GMT+04:00" duration-ms="6838" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="BugDemo15()[pri:17, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:58:05 GMT+04:00" name="BugDemo15" finished-at="2025-12-12T17:58:20 GMT+04:00" duration-ms="15011" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BugDemo15 -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:58:20 GMT+04:00" name="closepage" finished-at="2025-12-12T17:58:20 GMT+04:00" duration-ms="605" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:58:20 GMT+04:00" name="openpage" finished-at="2025-12-12T17:58:26 GMT+04:00" duration-ms="5620" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="BugDemo16()[pri:18, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:58:26 GMT+04:00" name="BugDemo16" finished-at="2025-12-12T17:58:43 GMT+04:00" duration-ms="17332" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BugDemo16 -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:58:43 GMT+04:00" name="closepage" finished-at="2025-12-12T17:58:44 GMT+04:00" duration-ms="712" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:58:44 GMT+04:00" name="openpage" finished-at="2025-12-12T17:58:50 GMT+04:00" duration-ms="5728" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="BugDemo17()[pri:19, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:58:50 GMT+04:00" name="BugDemo17" finished-at="2025-12-12T17:59:03 GMT+04:00" duration-ms="12777" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BugDemo17 -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:59:03 GMT+04:00" name="closepage" finished-at="2025-12-12T17:59:03 GMT+04:00" duration-ms="245" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:59:03 GMT+04:00" name="openpage" finished-at="2025-12-12T17:59:09 GMT+04:00" duration-ms="6066" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="BugDemo18()[pri:20, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:59:09 GMT+04:00" name="BugDemo18" finished-at="2025-12-12T17:59:35 GMT+04:00" duration-ms="26223" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BugDemo18 -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:59:35 GMT+04:00" name="closepage" finished-at="2025-12-12T17:59:36 GMT+04:00" duration-ms="401" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:59:36 GMT+04:00" name="openpage" finished-at="2025-12-12T17:59:42 GMT+04:00" duration-ms="6751" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="BugDemo19()[pri:21, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T17:59:42 GMT+04:00" name="BugDemo19" finished-at="2025-12-12T18:00:11 GMT+04:00" duration-ms="28182" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BugDemo19 -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:00:11 GMT+04:00" name="closepage" finished-at="2025-12-12T18:00:11 GMT+04:00" duration-ms="212" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:00:11 GMT+04:00" name="openpage" finished-at="2025-12-12T18:00:16 GMT+04:00" duration-ms="5641" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="BugDemo20()[pri:22, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:00:16 GMT+04:00" name="BugDemo20" finished-at="2025-12-12T18:00:46 GMT+04:00" duration-ms="29141" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BugDemo20 -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:00:46 GMT+04:00" name="closepage" finished-at="2025-12-12T18:00:46 GMT+04:00" duration-ms="495" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:00:46 GMT+04:00" name="openpage" finished-at="2025-12-12T18:00:52 GMT+04:00" duration-ms="5753" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="BugDemo21()[pri:23, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:00:52 GMT+04:00" name="BugDemo21" finished-at="2025-12-12T18:01:07 GMT+04:00" duration-ms="14996" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BugDemo21 -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:01:07 GMT+04:00" name="closepage" finished-at="2025-12-12T18:01:07 GMT+04:00" duration-ms="595" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:01:07 GMT+04:00" name="openpage" finished-at="2025-12-12T18:01:14 GMT+04:00" duration-ms="6459" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="BugDemo22()[pri:24, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:01:14 GMT+04:00" name="BugDemo22" finished-at="2025-12-12T18:01:36 GMT+04:00" duration-ms="21680" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BugDemo22 -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:01:36 GMT+04:00" name="closepage" finished-at="2025-12-12T18:01:36 GMT+04:00" duration-ms="826" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:01:36 GMT+04:00" name="openpage" finished-at="2025-12-12T18:01:45 GMT+04:00" duration-ms="8531" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="BugDemo23()[pri:25, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:01:45 GMT+04:00" name="BugDemo23" finished-at="2025-12-12T18:02:18 GMT+04:00" duration-ms="32775" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BugDemo23 -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:02:18 GMT+04:00" name="closepage" finished-at="2025-12-12T18:02:18 GMT+04:00" duration-ms="267" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:02:18 GMT+04:00" name="openpage" finished-at="2025-12-12T18:02:24 GMT+04:00" duration-ms="6008" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="cartflowdemo()[pri:26, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:02:24 GMT+04:00" name="cartflowdemo" finished-at="2025-12-12T18:03:03 GMT+04:00" duration-ms="39313" status="FAIL">
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
+            <message>
+              <![CDATA[element click intercepted: Element <a href="https://academybugs.com/find-bugs/">...</a> is not clickable at point (1223, 30). Other element would receive the click: <div id="ec-testing-notice-modal" style="position: fixed; inset: 0; background: rgba(0,0,0,0.55); display: flex; align-items: center; justify-content: center; z-index: 99999; font-family: Arial, sans-serif;">...</div>
+  (Session info: chrome=143.0.7499.41)
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [8d7290c726a540245307ca3aaeaa5ed1, clickElement {id=f.0DF4E7FAC782B65DCB064CF2535EDFB0.d.F166EAFC05C9AA47F3547EF934B47A7E.e.309}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.41, chrome: {chromedriverVersion: 143.0.7499.42 (24bdc8c48a0c..., userDataDir: C:\Users\vedav\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51335}, goog:processID: 29964, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51335/devtoo..., se:cdpVersion: 143.0.7499.41, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (8d7290c726a540245307ca3aaeaa5ed1)] -> xpath: //a[normalize-space()='Find Bugs']]
+Session ID: 8d7290c726a540245307ca3aaeaa5ed1]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <a href="https://academybugs.com/find-bugs/">...</a> is not clickable at point (1223, 30). Other element would receive the click: <div id="ec-testing-notice-modal" style="position: fixed; inset: 0; background: rgba(0,0,0,0.55); display: flex; align-items: center; justify-content: center; z-index: 99999; font-family: Arial, sans-serif;">...</div>
+  (Session info: chrome=143.0.7499.41)
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [8d7290c726a540245307ca3aaeaa5ed1, clickElement {id=f.0DF4E7FAC782B65DCB064CF2535EDFB0.d.F166EAFC05C9AA47F3547EF934B47A7E.e.309}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.41, chrome: {chromedriverVersion: 143.0.7499.42 (24bdc8c48a0c..., userDataDir: C:\Users\vedav\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51335}, goog:processID: 29964, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51335/devtoo..., se:cdpVersion: 143.0.7499.41, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (8d7290c726a540245307ca3aaeaa5ed1)] -> xpath: //a[normalize-space()='Find Bugs']]
+Session ID: 8d7290c726a540245307ca3aaeaa5ed1
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at pages.FindBugsPage.negativecartflow(FindBugsPage.java:1174)
+at testModules.FindBugsElementsTest.cartflowdemo(FindBugsElementsTest.java:220)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cartflowdemo -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:03:03 GMT+04:00" name="closepage" finished-at="2025-12-12T18:03:03 GMT+04:00" duration-ms="196" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:03:03 GMT+04:00" name="openpage" finished-at="2025-12-12T18:03:09 GMT+04:00" duration-ms="5571" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="signup(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:27, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:03:09 GMT+04:00" name="signup" data-provider="newuser" finished-at="2025-12-12T18:03:51 GMT+04:00" duration-ms="41713" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[AutoTester]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[New]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[autotester@newmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[autotester@newmail.com]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[password@123]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[password@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signup -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:03:51 GMT+04:00" name="closepage" finished-at="2025-12-12T18:03:51 GMT+04:00" duration-ms="221" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:03:51 GMT+04:00" name="openpage" finished-at="2025-12-12T18:03:57 GMT+04:00" duration-ms="6001" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="signup(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:27, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:03:57 GMT+04:00" name="signup" data-provider="newuser" finished-at="2025-12-12T18:04:25 GMT+04:00" duration-ms="27838" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[AutoTester19]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[New19]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[autotester19@new1mail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[autotester19@new1mail.com]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[password@123]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[password@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signup -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:04:25 GMT+04:00" name="closepage" finished-at="2025-12-12T18:04:25 GMT+04:00" duration-ms="444" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:04:25 GMT+04:00" name="openpage" finished-at="2025-12-12T18:04:32 GMT+04:00" duration-ms="7125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="signinDemo(java.lang.String,java.lang.String)[pri:28, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:04:32 GMT+04:00" name="signinDemo" data-provider="existinguser" finished-at="2025-12-12T18:05:02 GMT+04:00" duration-ms="29133" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[tester@yopmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Password@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signinDemo -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:05:02 GMT+04:00" name="closepage" finished-at="2025-12-12T18:05:02 GMT+04:00" duration-ms="222" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:05:02 GMT+04:00" name="openpage" finished-at="2025-12-12T18:05:07 GMT+04:00" duration-ms="5640" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="signinDemo(java.lang.String,java.lang.String)[pri:28, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:05:07 GMT+04:00" name="signinDemo" data-provider="existinguser" finished-at="2025-12-12T18:05:38 GMT+04:00" duration-ms="31067" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[tester@newmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[password@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signinDemo -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:05:38 GMT+04:00" name="closepage" finished-at="2025-12-12T18:05:39 GMT+04:00" duration-ms="218" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:05:39 GMT+04:00" name="openpage" finished-at="2025-12-12T18:05:48 GMT+04:00" duration-ms="9321" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="ContentCheck()[pri:29, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:05:48 GMT+04:00" name="ContentCheck" finished-at="2025-12-12T18:06:00 GMT+04:00" duration-ms="11747" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ContentCheck -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:06:00 GMT+04:00" name="closepage" finished-at="2025-12-12T18:06:00 GMT+04:00" duration-ms="187" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:06:00 GMT+04:00" name="openpage" finished-at="2025-12-12T18:06:06 GMT+04:00" duration-ms="5763" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="sortingcheck()[pri:30, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:06:06 GMT+04:00" name="sortingcheck" finished-at="2025-12-12T18:06:26 GMT+04:00" duration-ms="20748" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sortingcheck -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FindBugsElementsTest@42a48628]" started-at="2025-12-12T18:06:26 GMT+04:00" name="closepage" finished-at="2025-12-12T18:06:27 GMT+04:00" duration-ms="222" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+      </class> <!-- testModules.FindBugsElementsTest -->
+      <class name="testModules.ReportBugsPageElementsTest">
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.ReportBugsPageElementsTest@293a5bf6]" started-at="2025-12-12T18:06:27 GMT+04:00" name="openpage" finished-at="2025-12-12T18:06:32 GMT+04:00" duration-ms="5680" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="reportpage()[pri:0, instance:testModules.ReportBugsPageElementsTest@293a5bf6]" started-at="2025-12-12T18:06:32 GMT+04:00" name="reportpage" finished-at="2025-12-12T18:07:42 GMT+04:00" duration-ms="70009" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reportpage -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.ReportBugsPageElementsTest@293a5bf6]" started-at="2025-12-12T18:07:42 GMT+04:00" name="closepage" finished-at="2025-12-12T18:07:43 GMT+04:00" duration-ms="266" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+      </class> <!-- testModules.ReportBugsPageElementsTest -->
+      <class name="testModules.TypesofBugsElementsTest">
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.TypesofBugsElementsTest@130d63be]" started-at="2025-12-12T17:47:52 GMT+04:00" name="openpage" finished-at="2025-12-12T17:47:57 GMT+04:00" duration-ms="5541" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="bugtypetest()[pri:0, instance:testModules.TypesofBugsElementsTest@130d63be]" started-at="2025-12-12T17:47:57 GMT+04:00" name="bugtypetest" finished-at="2025-12-12T17:48:36 GMT+04:00" duration-ms="38993" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bugtypetest -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.TypesofBugsElementsTest@130d63be]" started-at="2025-12-12T17:48:36 GMT+04:00" name="closepage" finished-at="2025-12-12T17:48:37 GMT+04:00" duration-ms="447" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+      </class> <!-- testModules.TypesofBugsElementsTest -->
+      <class name="testModules.FooterTest">
+        <test-method is-config="true" signature="openpage()[pri:0, instance:testModules.FooterTest@6cf0e0ba]" started-at="2025-12-12T17:46:17 GMT+04:00" name="openpage" finished-at="2025-12-12T17:46:22 GMT+04:00" duration-ms="5714" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openpage -->
+        <test-method signature="footertestcall()[pri:0, instance:testModules.FooterTest@6cf0e0ba]" started-at="2025-12-12T17:46:22 GMT+04:00" name="footertestcall" finished-at="2025-12-12T17:46:31 GMT+04:00" duration-ms="8786" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- footertestcall -->
+        <test-method is-config="true" signature="closepage()[pri:0, instance:testModules.FooterTest@6cf0e0ba]" started-at="2025-12-12T17:46:31 GMT+04:00" name="closepage" finished-at="2025-12-12T17:46:31 GMT+04:00" duration-ms="213" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepage -->
+      </class> <!-- testModules.FooterTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
